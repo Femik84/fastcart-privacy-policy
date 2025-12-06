@@ -1,0 +1,1 @@
+# fastcart-privacy-policy
